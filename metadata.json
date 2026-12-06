@@ -1,0 +1,6 @@
+{
+  "name": "LEDGERFLOW",
+  "description": "Real-time B2B financial analytics, automated multi-entity reconciliation, and cash flow forecasting for modern finance teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
